@@ -1,5 +1,12 @@
 # @uppy/transloadit
 
+## 6.2.1
+
+### Patch Changes
+
+- 45f3cd2: API calls to Transloadit’s own hosts no longer follow redirects. Calls to a custom `service` on another host keep following them.
+- 45f3cd2: Support Templates with a `redirect_url`: creating an Assembly now asks for the Assembly status instead of a redirect.
+
 ## 6.2.0
 
 ### Minor Changes
